@@ -1,5 +1,5 @@
 FROM adguard/adguardhome:v1.0.2@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152 AS agh
-FROM goacme/lego:v5.8.2@sha256:35bc1a435059c2404229a97485668e74c1152dd0233fbe896bfc18c3961e6392 AS lego
+FROM goacme/lego:v5.9.0@sha256:25e4405a2a400f7d6a2b2802659b72972555805eb9b91a634def160cf69a47ef AS lego
 FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS unbound-donor
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
