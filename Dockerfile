@@ -1,5 +1,5 @@
 FROM adguard/adguardhome:v1.0.2@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152 AS agh
-FROM goacme/lego:v5.9.0@sha256:25e4405a2a400f7d6a2b2802659b72972555805eb9b91a634def160cf69a47ef AS lego
+FROM goacme/lego:v5.10.1@sha256:ea6fbf34909843757ad0882ad3c3cc56f726005e2f05eecdac1aadd4f30d350b AS lego
 FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS unbound-donor
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
@@ -19,7 +19,7 @@ RUN mkdir -p /out && \
         cp -L "$f" "$dir/"; \
       done
 
-FROM golang:1.27.5-alpine3.25@sha256:373193bcdbf03ded14f4fce730caddd5fd877bebf719d7829c50a75589e45c8d AS builder
+FROM golang:1.27.5-alpine3.25@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS builder
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
